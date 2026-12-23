@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+/dataset/
+/data/
+/runs/
+/outputs/
+/evaluation/
+*.pt
+*.pth
+!/checkpoints/scbs_net_tsirmt.pt
+!/checkpoints/scbs_net_nudt_mirsdt.pt
